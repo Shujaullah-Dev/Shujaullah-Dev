@@ -20,26 +20,26 @@
 <br />
 
 <!-- ABOUT ME -->
-## 👨‍💻 About Me
+##  About Me
 
 > **Hi there! I'm Shujaullah Zahid**, an **Artificial Intelligence Graduate** from Pakistan passionate about designing intelligent, scalable software solutions to solve real-world problems.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚀 Current Focus</h3>
+      <h3> Current Focus</h3>
       <ul>
-        <li>📡 Monitoring Rice Crop Health using <b>Sentinel-1 SAR Data</b></li>
-        <li>🧠 Developing <b>RAG-based AI Research Assistants</b></li>
-        <li>🎙️ Building automated Speech-to-Text pipelines with <b>OpenAI Whisper</b></li>
+        <li> Monitoring Rice Crop Health using <b>Sentinel-1 SAR Data</b></li>
+        <li> Developing <b>RAG-based AI Research Assistants</b></li>
+        <li> Building automated Speech-to-Text pipelines with <b>OpenAI Whisper</b></li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🎯 Interests & Goal</h3>
+      <h3> Interests & Goal</h3>
       <ul>
-        <li>👁️ Computer Vision & Deep Learning</li>
-        <li>💬 Natural Language Processing & LLM Applications</li>
-        <li>🌐 Bridging cutting-edge AI research with accessible, high-performance web applications</li>
+        <li> Computer Vision & Deep Learning</li>
+        <li> Natural Language Processing & LLM Applications</li>
+        <li> Bridging cutting-edge AI research with accessible, high-performance web applications</li>
       </ul>
     </td>
   </tr>
@@ -48,15 +48,15 @@
 <br />
 
 <!-- TECH STACK -->
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 <div align="center">
 
 | Category | Technologies |
 | :--- | :--- |
-| **🤖 AI & Data Science** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white" /> |
-| **🌐 Web & Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,react,flask,django,fastapi,nodejs,mysql,sqlite&perline=12" /> |
-| **⚙️ DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,postman&perline=6" /> |
+| ** AI & Data Science** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white" /> |
+| ** Web & Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,react,flask,django,fastapi,nodejs,mysql,sqlite&perline=12" /> |
+| ** DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,postman&perline=6" /> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <br />
 
 <!-- GITHUB ANALYTICS -->
-## 📊 GitHub Analytics
+##  GitHub Analytics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Shujaullah-Dev&show_icons=true&theme=tokyonight&title_color=38bdf8&icon_color=38bdf8&hide_border=true&bg_color=0f172a&count_private=true" alt="GitHub Stats" />
