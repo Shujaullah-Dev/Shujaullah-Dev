@@ -54,9 +54,9 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| ** AI & Data Science** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white" /> |
-| ** Web & Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,react,flask,django,fastapi,nodejs,mysql,sqlite&perline=12" /> |
-| ** DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,postman&perline=6" /> |
+| **AI & Data Science** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white" /> |
+| **Web & Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,react,flask,django,fastapi,nodejs,mysql,sqlite&perline=12" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,postman&perline=6" /> |
 
 </div>
 
